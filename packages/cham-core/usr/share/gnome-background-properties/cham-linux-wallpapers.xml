@@ -2,12 +2,12 @@
 <!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
 <wallpapers>
   <wallpaper deleted="false">
-    <name>Cham Linux Default</name>
-    <filename>/usr/share/backgrounds/cham-linux/cham-linux-default.jpeg</filename>
-    <filename-dark>/usr/share/backgrounds/cham-linux/cham-linux-default.jpeg</filename-dark>
+    <name>Cham Linux</name>
+    <filename>/usr/share/backgrounds/cham-linux/Light-BG.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/cham-linux/Dark-BG.jpeg</filename-dark>
     <options>zoom</options>
     <shade_type>solid</shade_type>
-    <pcolor>#1B1F23</pcolor>
-    <scolor>#1B1F23</scolor>
+    <pcolor>#000000</pcolor>
+    <scolor>#000000</scolor>
   </wallpaper>
 </wallpapers>
